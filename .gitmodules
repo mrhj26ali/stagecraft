@@ -1,3 +1,3 @@
-[submodule "slidev-to-html"]
-	path = slidev-to-html
+[submodule "plugins/engines/slidev-engine/src/tools/slidev-to-html"]
+	path = plugins/engines/slidev-engine/src/tools/slidev-to-html
 	url = https://github.com/LLYlab/slidev-to-html.git
