@@ -1,3 +1,10 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+  - "plugins/format-domains/*"
+  - "plugins/engines/*"
+  - "plugins/utilities/*"
+
 shamefullyHoist: true
 
 # `playwright-chromium` is needed for `slidev export` (PDF/PNG/PPTX) and has a

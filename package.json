@@ -1,0 +1,21 @@
+{
+  "name": "stagecraft",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A plugin-oriented AI studio for generating presentations, documents, spreadsheets, and more.",
+  "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @stagecraft/studio dev",
+    "slides": "pnpm --filter @stagecraft/presentation-domain dev",
+    "slides:build": "pnpm --filter @stagecraft/presentation-domain build",
+    "slides:export": "pnpm --filter @stagecraft/presentation-domain export",
+    "build": "pnpm -r --if-present build",
+    "test": "pnpm -r --if-present test",
+    "lint": "pnpm -r --if-present lint"
+  }
+}
